@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Average+Sans&family=Luckiest+Guy&family=TikTok+Sans:opsz,wght@12..36,300..900&display=swap"
+        rel="stylesheet">
+
+    <title>Passwortgenerator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="fotos/passwort.png" type="image/x-icon">
+
+</head>
+
+<body>
+    <h1>Passwortgenerator</h1>
+
+
+    <div class="container">
+        <img id="eyes" src="./fotos/augen.png" onclick="eyesToggle()">
+        <section>
+            <div id="bar" class="bar"></div>
+        </section>
+
+        <section class="copyResetContainer">
+            <button id="copyBtn" onclick="copyBtn()">Kopieren</button>
+            <button id="resetBtn" onclick="resetBtn()">Reset</button>
+        </section>
+    </div>
+    <button id="generateBtn" onclick="generatePassword() ">Passwort generieren</button>
+
+    <div class="messageContainer">
+        <img id="cancelBtn" src="./fotos/vollbild-beenden.png" onclick="cancelBtn()">
+        <h2>Passwort wurde kopiert!</h2>
+    </div>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
